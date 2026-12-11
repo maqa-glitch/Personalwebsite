@@ -1,4 +1,4 @@
-# Personal Portfolio Website
+# Personalwebsite
 
 This is a static personal portfolio website for Mahammad Ismayilzada. It is built with HTML, CSS, and JavaScript and contains separate Home, About, Projects, and Contact pages.
 
