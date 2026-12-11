@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Mahammad Ismayilzada</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">MAHAMMAD ISMAYILZADA<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <div class="game-hud">
+        <div class="hud-top">
+          <div class="hud-title pixel-font">PLAYER 1: MAHAMMAD</div>
+          <div class="hud-badge pixel-font">CLASS: IT FRESHMAN // ADA UNIVERSITY</div>
+        </div>
+
+        <div class="about-game-grid">
+          <div class="game-box">
+            <h3 class="pixel-font">[ WHO I AM ]</h3>
+            <p>I am a first-year Information Technology student at ADA University. My courses have introduced me to software systems and web design, while my own practice has helped me become more comfortable building projects step by step. Away from my laptop, I enjoy pool, football, and solving technical problems.</p>
+          </div>
+
+          <div class="game-box">
+            <h3 class="pixel-font">[ ORIGIN STORY ]</h3>
+            <p>I began programming at STEP IT Academy in 2022 and received a coding certificate in summer 2023. I learned the basics of Python, HTML, and LEGO robotics there, and I am now applying that foundation in university labs and independent projects.</p>
+          </div>
+
+          <div class="game-box">
+            <h3 class="pixel-font">[ UNLOCKED BADGES &amp; SKILLS ]</h3>
+            <ul>
+              <li><strong>Certifications:</strong> Coding Certificate from STEP IT Academy (Summer 2023)</li>
+              <li><strong>Specialized Training:</strong> Lego Robotics Programming</li>
+            </ul>
+            <div class="stat-row">
+              <div class="stat-label pixel-font"><span>PYTHON</span><span>85%</span></div>
+              <div class="stat-bar"><div class="stat-fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label pixel-font"><span>HTML / CSS</span><span>90%</span></div>
+              <div class="stat-bar"><div class="stat-fill" style="width: 90%;"></div></div>
+            </div>
+          </div>
+
+          <div class="game-box">
+            <h3 class="pixel-font">[ SIDE QUESTS &amp; HOBBIES ]</h3>
+            <p>Outside class, I play football with friends, volunteer at university or community events, and follow new developments in technology. Pool has also taught me to stay patient and plan several moves ahead.</p>
+            <div class="stat-row">
+              <div class="stat-label pixel-font"><span>ROBOTICS</span><span>88%</span></div>
+              <div class="stat-bar"><div class="stat-fill" style="width: 88%;"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label pixel-font"><span>STRATEGY (POOL)</span><span>82%</span></div>
+              <div class="stat-bar"><div class="stat-fill" style="width: 82%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="arcade-actions">
+          <div class="quest-details">
+            <div class="quest-title pixel-font">[ DAILY SIDE QUEST ]</div>
+            <p class="quest-text" id="quest-display" aria-live="polite">Choose a challenge and mark it complete to earn XP.</p>
+            <div class="xp-readout pixel-font" id="xp-display">XP: 1250 / 2000</div>
+          </div>
+          <button class="arcade-btn pixel-font" id="quest-btn">ROLL A QUEST</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Mahammad Ismayilzada. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
