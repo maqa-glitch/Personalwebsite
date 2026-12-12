@@ -23,7 +23,7 @@ This is a static personal portfolio website for Mahammad Ismayilzada. It is buil
 - `assets/profile-photo.png` - Profile photo
 - `assets/project-1-logic-gates.png` - Logic gates project image
 - `assets/project-2-hour-of-code.png` - Hour of Code group photo
-- `assets/project-3-lego-robotics.png` - Robotics project image
+- `assets/project-3-lego-robotics.jpeg` - Robotics project image
 - `assets/github-logo.png` - GitHub logo
 - `assets/source-control-logo.svg` - Source control icon linking to the repository
 - `assets/instagram-logo.png` - Instagram logo
