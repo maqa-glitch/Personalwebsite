@@ -1,6 +1,12 @@
 # SITE 1101 - Personal Website Development AI Chat
 
 ## User
+
+this site is from my 10 th grade like and can u do some changes to it?
+
+---
+
+## User
 no only change the project descriptions
 
 ## Assistant
