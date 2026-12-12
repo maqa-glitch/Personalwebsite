@@ -171,6 +171,10 @@ section {
   border-radius: 5px;
 }
 
+.social-circle:hover .source-control-logo {
+  filter: invert(1);
+}
+
 .btn-group {
   display: flex;
   gap: 1rem;
