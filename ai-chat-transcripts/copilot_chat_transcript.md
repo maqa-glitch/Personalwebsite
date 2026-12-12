@@ -669,3 +669,60 @@ wiat thats it?Nothing more left/
 The website, public repository, commits, and GitHub Pages deployment are all done, and you confirmed the pages work. I updated this Copilot transcript because the earlier copy stopped before the GitHub setup discussion. For submission, provide the live website link, repository link, and both AI transcripts. No further website changes are required unless you want to make optional improvements.
 
 ---
+
+## User (turn 53)
+
+hold on where are my ai markdwon chats in github
+
+## Assistant (turn 53)
+
+They aren’t in GitHub. Your repository contains the website files; both chat transcripts are saved locally in **Downloads**:
+
+- [ai_chat_transcript.md](</C:/Users/ASUS/Downloads/ai_chat_transcript.md>)
+- [copilot_chat_transcript.md](</C:/Users/ASUS/Downloads/copilot_chat_transcript.md>)
+
+I kept them out of the public repository so the chats wouldn’t be published on the web. Submit the Markdown files separately with your assignment.
+
+---
+
+## User (turn 54)
+
+it should be in github.
+
+## Assistant (turn 54)
+
+Understood—you confirmed you want both full transcripts published in the public repo. I’ll place them in a clearly named folder and update the README.The transcripts are copied into the repo and listed in the README. I’ll commit them now, then push the new commit to GitHub.Done. Both transcripts are now committed and pushed to the public repo in [`ai-chat-transcripts/`](https://github.com/maqa-glitch/Personalwebsite/tree/main/ai-chat-transcripts), and the [README](https://github.com/maqa-glitch/Personalwebsite/blob/main/README.md) points to them.
+
+- [Gemini transcript](https://github.com/maqa-glitch/Personalwebsite/blob/main/ai-chat-transcripts/ai_chat_transcript.md)
+- [Copilot transcript](https://github.com/maqa-glitch/Personalwebsite/blob/main/ai-chat-transcripts/copilot_chat_transcript.md)
+
+Because GitHub Pages deploys from `main` and the repository root, these files may also be publicly accessible through your Pages site.
+
+---
+
+## User (turn 55)
+
+alright now everything must be done i guess
+
+## Assistant (turn 55)
+
+I’ll do one quick check that the latest transcript commit didn’t disrupt the live site.Yes—your project work is done. I checked that the live site loads, the latest GitHub Pages build succeeded, and both transcripts are in the public repository.
+
+For submission, provide:
+- [Live website](https://maqa-glitch.github.io/Personalwebsite/)
+- [GitHub repository](https://github.com/maqa-glitch/Personalwebsite)
+- The AI transcripts in [`ai-chat-transcripts/`](https://github.com/maqa-glitch/Personalwebsite/tree/main/ai-chat-transcripts)
+
+The only thing left is submitting those to your instructor.
+
+---
+
+## User (turn 56)
+
+do we need to renew our copilot transcript?
+
+## Assistant (turn 56)
+
+Yes. Your previous transcript ended before the latest GitHub upload and final checks. I updated both copies through this conversation, including this answer.
+
+---
