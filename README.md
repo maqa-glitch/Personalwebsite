@@ -26,6 +26,7 @@ This is a static personal portfolio website for Mahammad Ismayilzada. It is buil
 - `assets/project-3-lego-robotics.jpeg` - Robotics project image
 - `assets/github-logo.png` - GitHub logo
 - `assets/source-control-logo.svg` - Source control icon linking to the repository
+- `assets/email-logo.svg` - Email icon linking to the contact address
 - `assets/instagram-logo.png` - Instagram logo
 
 ## AI chat transcripts
