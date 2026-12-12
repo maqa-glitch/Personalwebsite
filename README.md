@@ -33,7 +33,7 @@ This is a static personal portfolio website for Mahammad Ismayilzada. It is buil
 
 The full AI-assisted development conversations are included in `ai-chat-transcripts/`:
 
-- `ai-chat-transcripts/ai_chat_transcript.md` - Gemini conversation
+- `ai-chat-transcripts/gemini_chat_transcript.md` - Gemini conversation
 - `ai-chat-transcripts/copilot_chat_transcript.md` - Copilot conversation
 
 ## Run locally
