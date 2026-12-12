@@ -18,8 +18,8 @@ This is a static personal portfolio website for Mahammad Ismayilzada. It is buil
 ## Project structure
 
 - `index.html`, `about.html`, `projects.html`, `contact.html` - Website pages
-- `style.css` - Shared styles
-- `script.js` - Interactive JavaScript
+- `css/style.css` - Shared styles
+- `js/script.js` - Interactive JavaScript
 - `assets/profile-photo.png` - Profile photo
 - `assets/project-1-logic-gates.png` - Logic gates project image
 - `assets/project-2-hour-of-code.png` - Hour of Code group photo

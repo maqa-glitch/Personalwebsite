@@ -726,3 +726,77 @@ do we need to renew our copilot transcript?
 Yes. Your previous transcript ended before the latest GitHub upload and final checks. I updated both copies through this conversation, including this answer.
 
 ---
+
+## User (turn 57)
+
+how can i finde my wesbiteslink
+
+## Assistant (turn 57)
+
+Your website link is [https://maqa-glitch.github.io/Personalwebsite/](https://maqa-glitch.github.io/Personalwebsite/).
+
+You can also find it in your GitHub repository under **Settings → Pages**, where GitHub shows the published-site link.
+
+---
+
+## User (turn 58)
+
+wait dose my instagram link or logo work?ckeck it rq
+
+## Assistant (turn 58)
+
+Yes—the Instagram logo and clickable link are on your live homepage. The link points to [@maqa.ismlzde09](https://instagram.com/maqa.ismlzde09). Instagram limits what I can verify from here, so click the icon in your browser to confirm it opens the right profile.
+
+---
+
+## User (turn 59)
+
+it says profile isnt available
+
+## Assistant (turn 59)
+
+No problem—I haven’t changed the site. The Instagram icon still points to `https://instagram.com/maqa.ismlzde09`. If Instagram says the profile isn’t available, that account URL may be wrong or inactive.
+
+---
+
+## User (turn 60)
+
+my account in insta is priavte maybe because of that?
+
+## Assistant (turn 60)
+
+A private Instagram account usually still has a visible profile page; people who aren’t approved followers see a **“This account is private”** notice rather than “Profile isn’t available.”
+
+That message more often means the username or profile URL is wrong, the handle changed, or the account is deactivated. Check the exact username in Instagram and copy your profile link from there. A private profile will still only show posts to approved followers.
+
+---
+
+## User (turn 61)
+
+wait lemme send u my insta link
+
+## Assistant (turn 61)
+
+Sure—send the Instagram profile link, and I’ll check it against the one on your site.
+
+---
+
+## User (turn 62)
+
+https://www.instagram.com/maqa.ismlzde/ here
+
+## Assistant (turn 62)
+
+Thanks—your link uses a different handle. I updated both Instagram links on the site to the URL you sent, then published the change. The profile is available and private; the Pages rebuild was still running, so the live page could briefly show the old link.
+
+---
+
+## User (turn 63)
+
+also can u separate js and css in different folders pls and renew our ai transcript md thats it
+
+## Assistant (turn 63)
+
+Moved the shared stylesheet to `css/style.css` and the JavaScript to `js/script.js`, updated all four HTML pages and the README to use the new paths, and refreshed this transcript.
+
+---
